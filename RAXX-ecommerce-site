@@ -1,0 +1,9 @@
+my-ecommerce-site/
+│
+├── index.html
+├── style.css
+├── script.js
+└── images/
+    ├── tshirt.jpg
+    ├── shoes.jpg
+    └── watch.jpg
